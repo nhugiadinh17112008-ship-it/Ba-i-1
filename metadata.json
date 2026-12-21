@@ -1,0 +1,6 @@
+{
+  "name": "Giáo án điện tử Tin học 10 – Bài 1: Thông tin và xử lí thông tin",
+  "description": "Kế hoạch bài giảng điện tử tương tác môn Tin học 10 (Kết nối tri thức với cuộc sống), Bài 1: Thông tin và xử lí thông tin (2 tiết – 90 phút).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
